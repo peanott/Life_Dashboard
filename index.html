@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Life Dashboard</title>
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:#17120f;background:#fff8f2}
+.sky{background:linear-gradient(160deg,#1765d8,#ff7a3d);color:#fff;padding:56px max(5vw,20px) 48px}
+.w{max-width:760px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{width:64px;height:64px;border-radius:15px;box-shadow:0 0 0 2px rgba(255,255,255,.6)}
+h1{font-size:clamp(34px,6vw,48px);line-height:1.05;margin:0}
+.lead{font-size:19px;margin:18px 0 0;max-width:56ch}
+main{padding:36px max(5vw,20px) 56px}
+h2{font-size:22px;margin:32px 0 8px}
+ul{padding-left:1.2em}
+a{color:#2563eb}
+footer{border-top:1px solid #eadfd5;padding-top:16px;margin-top:40px;font-size:15px;color:#6d655f}
+</style>
+</head>
+<body>
+<header class="sky"><div class="w">
+  <div class="brand"><img src="logo.svg" alt=""><h1>Life Dashboard</h1></div>
+  <p class="lead">A personal morning dashboard: today's schedule, new email, newsletters, weather and a to-do list on one page.</p>
+</div></header>
+<main><div class="w">
+  <h2>What it does</h2>
+  <ul>
+    <li>Shows today's events from your Google Calendar on an hour-by-hour ribbon.</li>
+    <li>Lists recent email from your Gmail inbox, split into personal mail and newsletters.</li>
+    <li>Shows the local weather forecast and keeps a simple to-do list.</li>
+  </ul>
+  <h2>How it uses Google data</h2>
+  <p>Life Dashboard runs on the user's own computer. It asks Google for read-only access to Calendar and Gmail, only to display that information to the same signed-in user. It never sends, deletes or changes email or events, and it does not share Google data with anyone.</p>
+  <p>Read the full <a href="privacy.html">privacy policy</a>.</p>
+  <footer>Life Dashboard is a personal project. Contact: <a href="mailto:tuanlam15022007@gmail.com">tuanlam15022007@gmail.com</a></footer>
+</div></main>
+</body>
+</html>
